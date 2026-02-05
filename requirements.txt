@@ -1,0 +1,42 @@
+# Emergence System - Python Dependencies
+
+# 核心依賴（Mock LLM模式不需要任何依賴）
+# 以下依賴僅在使用真實LLM時需要
+
+# OpenAI API（可選）
+# openai>=1.0.0
+
+# Anthropic API（可選）
+# anthropic>=0.18.0
+
+# 本地LLM接口（可選）
+# requests>=2.31.0
+
+# 數據處理和可視化（用於實驗分析，可選）
+# matplotlib>=3.7.0
+# numpy>=1.24.0
+# pandas>=2.0.0
+
+# 網絡分析（用於可視化關係網絡，可選）
+# networkx>=3.0
+
+# 注意：
+# 1. Mock LLM模式（演示和測試）不需要安裝任何依賴
+# 2. 只有在使用特定LLM時才需要取消相應行的註釋並安裝
+# 3. 可視化工具是可選的，用於實驗分析
+
+# 最小安裝（只運行Mock模式）：
+#   無需安裝任何包
+
+# OpenAI模式：
+#   pip install openai
+
+# Anthropic模式：
+#   pip install anthropic
+
+# 本地Ollama模式：
+#   pip install requests
+#   # 並安裝Ollama: https://ollama.ai/
+
+# 完整安裝（所有功能）：
+#   pip install openai anthropic requests matplotlib numpy pandas networkx
