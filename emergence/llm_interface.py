@@ -179,6 +179,51 @@ class LocalLLMInterface(BaseLLMInterface):
             return f"[LLM錯誤: {str(e)}]"
 
 
+class GeminiInterface(BaseLLMInterface):
+    """Google Gemini API 接口"""
+
+    def __init__(self, api_key: str, model: str = "gemini-pro"):
+        """
+        初始化Gemini接口
+
+        Args:
+            api_key: Google API密鑰
+            model: 模型名稱 (gemini-pro, gemini-pro-vision等)
+        """
+        self.api_key = api_key
+        self.model = model
+
+        try:
+            import google.generativeai as genai
+            genai.configure(api_key=api_key)
+            self.model_instance = genai.GenerativeModel(model)
+        except ImportError:
+            raise ImportError("請安裝google-generativeai: pip install google-generativeai")
+
+    def generate(
+        self,
+        system_prompt: str,
+        user_message: str,
+        max_tokens: int = 500,
+        temperature: float = 0.8
+    ) -> str:
+        """生成回應"""
+        try:
+            # Gemini將system prompt和user message結合
+            full_prompt = f"{system_prompt}\n\nUser: {user_message}\nAssistant:"
+
+            response = self.model_instance.generate_content(
+                full_prompt,
+                generation_config={
+                    "temperature": temperature,
+                    "max_output_tokens": max_tokens,
+                }
+            )
+            return response.text
+        except Exception as e:
+            return f"[LLM錯誤: {str(e)}]"
+
+
 class MockLLMInterface(BaseLLMInterface):
     """
     模擬LLM接口（用於測試，不需要真實API）
@@ -258,7 +303,7 @@ def create_llm_interface(
     創建LLM接口
 
     Args:
-        interface_type: "openai", "anthropic", "local", "mock"
+        interface_type: "openai", "anthropic", "gemini", "local", "mock"
         **kwargs: 特定接口的參數
 
     Returns:
@@ -274,6 +319,9 @@ def create_llm_interface(
         # Anthropic
         llm = create_llm_interface("anthropic", api_key="sk-ant-...", model="claude-3-sonnet-20240229")
 
+        # Google Gemini
+        llm = create_llm_interface("gemini", api_key="YOUR_GEMINI_KEY", model="gemini-pro")
+
         # 本地Ollama
         llm = create_llm_interface("local", model="llama2")
     """
@@ -283,6 +331,8 @@ def create_llm_interface(
         return OpenAIInterface(**kwargs)
     elif interface_type == "anthropic":
         return AnthropicInterface(**kwargs)
+    elif interface_type == "gemini":
+        return GeminiInterface(**kwargs)
     elif interface_type == "local":
         return LocalLLMInterface(**kwargs)
     else:

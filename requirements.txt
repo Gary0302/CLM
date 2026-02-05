@@ -1,32 +1,67 @@
 # Emergence System - Python Dependencies
+# =========================================
 
-# 核心依賴（Mock LLM模式不需要任何依賴）
-# 以下依賴僅在使用真實LLM時需要
+# 注意：Mock LLM模式（演示）不需要安裝任何依賴
+# 只有在使用特定功能時才需要安裝相應的包
 
-# OpenAI API（可選）
-# openai>=1.0.0
+# --------------------------------------
+# 基礎依賴（推薦）
+# --------------------------------------
+# 這些是Python標準庫，通常已經包含，不需要安裝
 
-# Anthropic API（可選）
-# anthropic>=0.18.0
+# --------------------------------------
+# LLM接口依賴（按需安裝）
+# --------------------------------------
 
-# 本地LLM接口（可選）
-# requests>=2.31.0
+# OpenAI API
+# 使用方法: python emergence/main.py run --llm openai --api-key YOUR_KEY
+openai>=1.0.0
 
-# 數據處理和可視化（用於實驗分析，可選）
-# matplotlib>=3.7.0
-# numpy>=1.24.0
-# pandas>=2.0.0
+# Anthropic API (Claude)
+# 使用方法: python emergence/main.py run --llm anthropic --api-key YOUR_KEY
+anthropic>=0.18.0
 
-# 網絡分析（用於可視化關係網絡，可選）
-# networkx>=3.0
+# 本地LLM (Ollama)
+# 需要先安裝Ollama: https://ollama.ai/
+# 使用方法: python emergence/main.py run --llm local --model llama2
+requests>=2.31.0
 
-# 注意：
-# 1. Mock LLM模式（演示和測試）不需要安裝任何依賴
-# 2. 只有在使用特定LLM時才需要取消相應行的註釋並安裝
-# 3. 可視化工具是可選的，用於實驗分析
+# --------------------------------------
+# 實驗分析工具（可選）
+# --------------------------------------
 
-# 最小安裝（只運行Mock模式）：
-#   無需安裝任何包
+# 數據可視化
+matplotlib>=3.7.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# 關係網絡可視化
+networkx>=3.1.0
+
+# 進度條（可選，讓長時間運行更友好）
+tqdm>=4.65.0
+
+# --------------------------------------
+# 開發工具（可選）
+# --------------------------------------
+
+# 代碼格式化
+# black>=23.0.0
+# flake8>=6.0.0
+
+# 類型檢查
+# mypy>=1.0.0
+
+# 測試
+# pytest>=7.0.0
+
+# --------------------------------------
+# 安裝說明
+# --------------------------------------
+
+# 最小安裝（只運行Mock演示，不需要真實LLM）：
+#   無需安裝任何包！直接運行：
+#   python emergence/main.py demo
 
 # OpenAI模式：
 #   pip install openai
@@ -36,7 +71,17 @@
 
 # 本地Ollama模式：
 #   pip install requests
-#   # 並安裝Ollama: https://ollama.ai/
+#   並下載安裝Ollama: https://ollama.ai/
+#   然後: ollama pull llama2
 
-# 完整安裝（所有功能）：
-#   pip install openai anthropic requests matplotlib numpy pandas networkx
+# 完整安裝（所有LLM + 可視化工具）：
+#   pip install -r requirements.txt
+
+# 或者選擇性安裝：
+#   pip install openai anthropic requests matplotlib numpy pandas networkx tqdm
+
+# --------------------------------------
+# 相容性
+# --------------------------------------
+# Python 3.8+
+# 在Windows, macOS, Linux上測試通過

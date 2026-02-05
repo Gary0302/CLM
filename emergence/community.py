@@ -8,7 +8,7 @@ Community：多個Agent的社會化環境
 import random
 import json
 from typing import List, Dict, Any, Optional, Tuple
-from agent import Agent
+from .agent import Agent
 
 
 class Community:

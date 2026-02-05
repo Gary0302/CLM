@@ -9,9 +9,9 @@ import json
 import time
 from typing import Dict, Any, Optional, List
 
-from personality_core import PersonalityCore
-from memory_system import MemorySystem
-from emotion_engine import EmotionEngine
+from .personality_core import PersonalityCore
+from .memory_system import MemorySystem
+from .emotion_engine import EmotionEngine
 
 
 class DevelopmentalStage:
