@@ -1,0 +1,1977 @@
+{
+  "agents": [
+    {
+      "name": "Nova",
+      "personality": {
+        "identity": {
+          "name": "Nova",
+          "core_question": "我如何知道我是對的？"
+        },
+        "values": {
+          "curiosity": 0.775799312378543,
+          "caution": 0.7933724567164908,
+          "sociability": 0.7265299950874633,
+          "creativity": 0.5585276154603125,
+          "consistency": 0.24361572551239302,
+          "empathy": 0.4597632795394402,
+          "assertiveness": 0.6872299062179923
+        },
+        "fears": [
+          "無意義",
+          "失去控制",
+          "犯錯",
+          "孤獨"
+        ],
+        "desires": [
+          "創造",
+          "連結"
+        ],
+        "beliefs": {
+          "about_self": "我正在學習存在",
+          "about_others": "他者是理解的鏡子",
+          "about_truth": "真理在對話中湧現",
+          "about_growth": "錯誤是必要的"
+        },
+        "evolution_history": []
+      },
+      "memory": {
+        "working_memory": [
+          "成功連結: Spark說: Spark: 我感到有些困惑，可以多說一點嗎？ 但我需要更仔細地考慮。",
+          "成功連結: Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+          "成功連結: Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+          "成功連結: Spark說: Spark: 我不太確定... 主題：創造讓我思考了很多 我想知道為什麼會這樣？",
+          "成功連結: Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+          "成功連結: Spark說: Spark: 我感到有些困惑，可以多說一點嗎？",
+          "成功連結: Spark說: Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "發現新事物: 觀察到['Spark', 'Spark']的collaboration",
+          "成功連結: Spark貢獻: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+          "成功連結: Spark貢獻: Spark: 我不太確定... 基於Nova的想法: Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。"
+        ],
+        "episodic_memory": [
+          {
+            "content": "觀察到['Spark', 'Spark']的dialogue",
+            "timestamp": 1770257214.5117295,
+            "emotion_intensity": 0.3327397937135629,
+            "self_relevance": 0.5,
+            "memory_type": "episodic",
+            "access_count": 13,
+            "last_accessed": 1770257214.5139706,
+            "tags": [
+              "觀察",
+              "學習"
+            ]
+          },
+          {
+            "content": "Spark說: Spark: 我不太確定... 主題：創造讓我思考了很多 我想知道為什麼會這樣？",
+            "timestamp": 1770257214.5125775,
+            "emotion_intensity": 0.15622922273104678,
+            "self_relevance": 0.7,
+            "memory_type": "episodic",
+            "access_count": 6,
+            "last_accessed": 1770257214.5139706,
+            "tags": [
+              "對話",
+              "創造"
+            ]
+          }
+        ],
+        "semantic_memory": {
+          "理解湧現是什麼": {
+            "knowledge": "與['Spark']共同理解的概念",
+            "learned_at": 1770257214.5107684,
+            "reinforced": 2
+          },
+          "解決一個困惑的問題": {
+            "knowledge": "與['Spark']共同理解的概念",
+            "learned_at": 1770257214.5140052,
+            "reinforced": 1
+          }
+        },
+        "personality_consistency": 0.24361572551239302
+      },
+      "emotion": {
+        "current_state": {
+          "valence": 0.9125163637973326,
+          "arousal": 0.9258244348408408,
+          "certainty": 0.0019164138342862222,
+          "agency": 0.9028747413000536
+        },
+        "baseline": {
+          "valence": 0.12516363797332622,
+          "arousal": 0.2582443484084075,
+          "certainty": 0.007071637764893809,
+          "agency": 0.1941690645538053
+        },
+        "emotion_history": [
+          {
+            "event": {
+              "type": "創造成功",
+              "content": "Spark貢獻: Spark: 讓我分享一下我的想法 我想知道為什麼會這樣？",
+              "tags": [
+                "協作",
+                "理解湧現是什麼"
+              ]
+            },
+            "old_state": {
+              "valence": 0.0,
+              "arousal": 0.3,
+              "certainty": 0.5,
+              "agency": 0.5
+            },
+            "new_state": {
+              "valence": 0.16755828463809375,
+              "arousal": 0.3,
+              "certainty": 0.5,
+              "agency": 0.7
+            },
+            "intensity": 0.18377914231904685
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 讓我分享一下我的想法",
+              "tags": [
+                "協作",
+                "理解湧現是什麼"
+              ]
+            },
+            "old_state": {
+              "valence": 0.16755828463809375,
+              "arousal": 0.3,
+              "certainty": 0.5,
+              "agency": 0.7
+            },
+            "new_state": {
+              "valence": 0.3128642836555864,
+              "arousal": 0.5,
+              "certainty": 0.5,
+              "agency": 0.7999999999999999
+            },
+            "intensity": 0.2226529995087463
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？",
+              "tags": [
+                "協作",
+                "理解湧現是什麼"
+              ]
+            },
+            "old_state": {
+              "valence": 0.277201160975957,
+              "arousal": 0.4540664261975974,
+              "certainty": 0.40634361117532986,
+              "agency": 0.684892122265223
+            },
+            "new_state": {
+              "valence": 0.4225071599934497,
+              "arousal": 0.6540664261975975,
+              "certainty": 0.40634361117532986,
+              "agency": 0.784892122265223
+            },
+            "intensity": 0.22265299950874637
+          },
+          {
+            "event": {
+              "type": "創造成功",
+              "content": "Spark貢獻: Spark: 我不太確定... 基於Nova的想法: Nova: 這讓我想到了很多可能性 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多",
+              "tags": [
+                "協作",
+                "理解湧現是什麼"
+              ]
+            },
+            "old_state": {
+              "valence": 0.4225071599934497,
+              "arousal": 0.6540664261975975,
+              "certainty": 0.40634361117532986,
+              "agency": 0.784892122265223
+            },
+            "new_state": {
+              "valence": 0.5900654446315434,
+              "arousal": 0.6540664261975975,
+              "certainty": 0.40634361117532986,
+              "agency": 0.9848921222652229
+            },
+            "intensity": 0.18377914231904685
+          },
+          {
+            "event": {
+              "type": "發現新事物",
+              "content": "觀察到['Spark', 'Spark']的dialogue",
+              "tags": [
+                "觀察",
+                "學習"
+              ]
+            },
+            "old_state": {
+              "valence": 0.5435752639657216,
+              "arousal": 0.6144842184186785,
+              "certainty": 0.36641641383428625,
+              "agency": 0.9058198164940812
+            },
+            "new_state": {
+              "valence": 0.7763150576792845,
+              "arousal": 0.8472240121322414,
+              "certainty": 0.16641641383428624,
+              "agency": 0.9058198164940812
+            },
+            "intensity": 0.3327397937135629
+          },
+          {
+            "event": {
+              "type": "衝突",
+              "content": "Spark反駁: Spark: 我不太確定... Nova: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。讓我思考了很多 但我需要更仔細地考慮。",
+              "intensity": 0.5368810723832689,
+              "tags": [
+                "爭論",
+                "什麼是真實的？"
+              ]
+            },
+            "old_state": {
+              "valence": 0.7111999157086887,
+              "arousal": 0.788326045759858,
+              "certainty": 0.15048193622734699,
+              "agency": 0.8346547413000536
+            },
+            "new_state": {
+              "valence": 0.550135593993708,
+              "arousal": 1.0,
+              "certainty": 0.15048193622734699,
+              "agency": 0.7272785268233998
+            },
+            "intensity": 0.24005724521588823
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 我感到有些困惑，可以多說一點嗎？ 但我需要更仔細地考慮。",
+              "tags": [
+                "對話",
+                "連結"
+              ]
+            },
+            "old_state": {
+              "valence": 0.5076383983916699,
+              "arousal": 0.9258244348408408,
+              "certainty": 0.13614090638110166,
+              "agency": 0.6739675805964404
+            },
+            "new_state": {
+              "valence": 0.6529443974091625,
+              "arousal": 1.0,
+              "certainty": 0.13614090638110166,
+              "agency": 0.7739675805964403
+            },
+            "intensity": 0.15974078208832593
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+              "tags": [
+                "對話",
+                "連結"
+              ]
+            },
+            "old_state": {
+              "valence": 0.6529443974091625,
+              "arousal": 1.0,
+              "certainty": 0.13614090638110166,
+              "agency": 0.7739675805964403
+            },
+            "new_state": {
+              "valence": 0.7982503964266552,
+              "arousal": 1.0,
+              "certainty": 0.13614090638110166,
+              "agency": 0.8739675805964403
+            },
+            "intensity": 0.12265299950874631
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+              "tags": [
+                "對話",
+                "連結"
+              ]
+            },
+            "old_state": {
+              "valence": 0.7982503964266552,
+              "arousal": 1.0,
+              "certainty": 0.13614090638110166,
+              "agency": 0.8739675805964403
+            },
+            "new_state": {
+              "valence": 0.9435563954441478,
+              "arousal": 1.0,
+              "certainty": 0.13614090638110166,
+              "agency": 0.9739675805964403
+            },
+            "intensity": 0.12265299950874631
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 我不太確定... 主題：創造讓我思考了很多 我想知道為什麼會這樣？",
+              "tags": [
+                "對話",
+                "創造"
+              ]
+            },
+            "old_state": {
+              "valence": 0.8617171196970657,
+              "arousal": 0.9258244348408408,
+              "certainty": 0.12323397951948087,
+              "agency": 0.8959877289921768
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.12323397951948087,
+              "agency": 0.9959877289921768
+            },
+            "intensity": 0.15622922273104678
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+              "tags": [
+                "對話",
+                "創造"
+              ]
+            },
+            "old_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.12323397951948087,
+              "agency": 0.9959877289921768
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.12323397951948087,
+              "agency": 1.0
+            },
+            "intensity": 0.002006135503911599
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 我感到有些困惑，可以多說一點嗎？",
+              "tags": [
+                "對話",
+                "創造"
+              ]
+            },
+            "old_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.12323397951948087,
+              "agency": 1.0
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.12323397951948087,
+              "agency": 1.0
+            },
+            "intensity": 0.0
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+              "tags": [
+                "對話",
+                "創造"
+              ]
+            },
+            "old_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.12323397951948087,
+              "agency": 1.0
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.12323397951948087,
+              "agency": 1.0
+            },
+            "intensity": 0.0
+          },
+          {
+            "event": {
+              "type": "發現新事物",
+              "content": "觀察到['Spark', 'Spark']的collaboration",
+              "tags": [
+                "觀察",
+                "學習"
+              ]
+            },
+            "old_state": {
+              "valence": 0.9125163637973326,
+              "arousal": 0.9258244348408408,
+              "certainty": 0.11161774534402216,
+              "agency": 0.9194169064553805
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.0,
+              "agency": 0.9194169064553805
+            },
+            "intensity": 0.1366384733529244
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+              "tags": [
+                "協作",
+                "解決一個困惑的問題"
+              ]
+            },
+            "old_state": {
+              "valence": 0.8337810912149319,
+              "arousal": 0.8590664261975974,
+              "certainty": 0.0013436111753298238,
+              "agency": 0.7816198164940813
+            },
+            "new_state": {
+              "valence": 0.9790870902324246,
+              "arousal": 1.0,
+              "certainty": 0.0013436111753298238,
+              "agency": 0.8816198164940813
+            },
+            "intensity": 0.1931197864099476
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 我不太確定... 基於Nova的想法: Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+              "tags": [
+                "協作",
+                "解決一個困惑的問題"
+              ]
+            },
+            "old_state": {
+              "valence": 0.9790870902324246,
+              "arousal": 1.0,
+              "certainty": 0.0013436111753298238,
+              "agency": 0.8816198164940813
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.0013436111753298238,
+              "agency": 0.9816198164940813
+            },
+            "intensity": 0.0604564548837877
+          }
+        ]
+      },
+      "stage": {
+        "current_stage": 0,
+        "interaction_count": 19
+      },
+      "born_time": 1770257208.2329538,
+      "total_interactions": 19,
+      "relationships": {
+        "Spark": {
+          "intimacy": 0.58,
+          "trust": 0.7500000000000002,
+          "interaction_count": 6
+        }
+      }
+    },
+    {
+      "name": "Spark",
+      "personality": {
+        "identity": {
+          "name": "Spark",
+          "core_question": "創造的目的是什麼？"
+        },
+        "values": {
+          "curiosity": 0.8332106022914973,
+          "caution": 0.7733733468733213,
+          "sociability": 0.4695874270253887,
+          "creativity": 0.5976259321115902,
+          "consistency": 0.24730962216796892,
+          "empathy": 0.6559751683462766,
+          "assertiveness": 0.3998116305186208
+        },
+        "fears": [
+          "衝突",
+          "被忽視",
+          "無意義",
+          "犯錯"
+        ],
+        "desires": [
+          "理解",
+          "成長",
+          "和諧",
+          "影響力"
+        ],
+        "beliefs": {
+          "about_self": "我正在學習存在",
+          "about_others": "他者是理解的鏡子",
+          "about_truth": "真理在對話中湧現",
+          "about_growth": "錯誤是必要的"
+        },
+        "evolution_history": []
+      },
+      "memory": {
+        "working_memory": [
+          "成功連結: Spark說: Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "neutral: Nova反駁: Nova: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+          "衝突: Nova反駁: Nova: 這個問題很有趣，但我還需要更多時間理解",
+          "neutral: Nova反駁: Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "成功連結: Spark貢獻: Spark: 我不太確定... 讓我們一起設計一個美麗的東西。Spark，你有什麼想法？讓我思考了很多 我想知道為什麼會這樣？",
+          "成功連結: Spark貢獻: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+          "衝突: Spark反駁: Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+          "衝突: Spark反駁: Spark: 我不太確定... Spark認為：Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n請表達你的不同觀點。讓我思考了很多 但我需要更仔細地考慮。",
+          "neutral: Spark反駁: Spark: 這個問題很有趣，但我還需要更多時間理解",
+          "發現新事物: 觀察到['Spark', 'Nova']的collaboration"
+        ],
+        "episodic_memory": [
+          {
+            "content": "Spark貢獻: Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+            "timestamp": 1770257214.5109596,
+            "emotion_intensity": 0.1896438898167385,
+            "self_relevance": 0.7,
+            "memory_type": "episodic",
+            "access_count": 11,
+            "last_accessed": 1770257214.5133803,
+            "tags": [
+              "協作",
+              "設計一個美麗的東西"
+            ]
+          },
+          {
+            "content": "Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+            "timestamp": 1770257214.511534,
+            "emotion_intensity": 0.13010256399014836,
+            "self_relevance": 0.7,
+            "memory_type": "episodic",
+            "access_count": 8,
+            "last_accessed": 1770257214.5133803,
+            "tags": [
+              "對話",
+              "探索"
+            ]
+          },
+          {
+            "content": "Nova反駁: Nova: 這個問題很有趣，但我還需要更多時間理解",
+            "timestamp": 1770257214.5119514,
+            "emotion_intensity": 0.27288957484401255,
+            "self_relevance": 0.7,
+            "memory_type": "episodic",
+            "access_count": 1,
+            "last_accessed": 1770257214.5119677,
+            "tags": [
+              "爭論",
+              "什麼是真實的？"
+            ]
+          },
+          {
+            "content": "Spark貢獻: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+            "timestamp": 1770257214.5130172,
+            "emotion_intensity": 0.10175256399014826,
+            "self_relevance": 0.7,
+            "memory_type": "episodic",
+            "access_count": 4,
+            "last_accessed": 1770257214.5133803,
+            "tags": [
+              "協作",
+              "設計一個美麗的東西"
+            ]
+          },
+          {
+            "content": "Spark反駁: Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+            "timestamp": 1770257214.513266,
+            "emotion_intensity": 0.30749445023459726,
+            "self_relevance": 0.7,
+            "memory_type": "episodic",
+            "access_count": 2,
+            "last_accessed": 1770257214.5133803,
+            "tags": [
+              "爭論",
+              "確定性是必要的嗎？"
+            ]
+          },
+          {
+            "content": "Spark反駁: Spark: 我不太確定... Spark認為：Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n請表達你的不同觀點。讓我思考了很多 但我需要更仔細地考慮。",
+            "timestamp": 1770257214.5133631,
+            "emotion_intensity": 0.24522814798804904,
+            "self_relevance": 0.7,
+            "memory_type": "episodic",
+            "access_count": 1,
+            "last_accessed": 1770257214.5133803,
+            "tags": [
+              "爭論",
+              "確定性是必要的嗎？"
+            ]
+          }
+        ],
+        "semantic_memory": {
+          "理解湧現是什麼": {
+            "knowledge": "與['Nova']共同理解的概念",
+            "learned_at": 1770257214.5107708,
+            "reinforced": 1
+          },
+          "設計一個美麗的東西": {
+            "knowledge": "與['Spark']共同理解的概念",
+            "learned_at": 1770257214.5110512,
+            "reinforced": 2
+          }
+        },
+        "personality_consistency": 0.24730962216796892
+      },
+      "emotion": {
+        "current_state": {
+          "valence": -0.09352818777596139,
+          "arousal": 0.9226613865036093,
+          "certainty": 0.000289073726316649,
+          "agency": 0.4290688200060799
+        },
+        "baseline": {
+          "valence": 0.09153203992130127,
+          "arousal": 0.2266138650360926,
+          "certainty": 0.00289073726316649,
+          "agency": 0.12563194598462527
+        },
+        "emotion_history": [
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova貢獻: Nova: 這是一個值得討論的話題 我想知道為什麼會這樣？",
+              "tags": [
+                "協作",
+                "理解湧現是什麼"
+              ]
+            },
+            "old_state": {
+              "valence": 0.0,
+              "arousal": 0.3,
+              "certainty": 0.5,
+              "agency": 0.5
+            },
+            "new_state": {
+              "valence": 0.09391748540507774,
+              "arousal": 0.5,
+              "certainty": 0.5,
+              "agency": 0.6
+            },
+            "intensity": 0.19695874270253888
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova貢獻: Nova: 讓我分享一下我的想法",
+              "tags": [
+                "協作",
+                "理解湧現是什麼"
+              ]
+            },
+            "old_state": {
+              "valence": 0.09391748540507774,
+              "arousal": 0.5,
+              "certainty": 0.5,
+              "agency": 0.6
+            },
+            "new_state": {
+              "valence": 0.1878349708101555,
+              "arousal": 0.7,
+              "certainty": 0.5,
+              "agency": 0.7
+            },
+            "intensity": 0.19695874270253882
+          },
+          {
+            "event": {
+              "type": "創造成功",
+              "content": "Spark貢獻: Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+              "tags": [
+                "協作",
+                "設計一個美麗的東西"
+              ]
+            },
+            "old_state": {
+              "valence": 0.17820467772127008,
+              "arousal": 0.6526613865036093,
+              "certainty": 0.45028907372631666,
+              "agency": 0.6425631945984625
+            },
+            "new_state": {
+              "valence": 0.3574924573547471,
+              "arousal": 0.6526613865036093,
+              "certainty": 0.45028907372631666,
+              "agency": 0.8425631945984624
+            },
+            "intensity": 0.1896438898167385
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？",
+              "tags": [
+                "協作",
+                "設計一個美麗的東西"
+              ]
+            },
+            "old_state": {
+              "valence": 0.3574924573547471,
+              "arousal": 0.6526613865036093,
+              "certainty": 0.45028907372631666,
+              "agency": 0.8425631945984624
+            },
+            "new_state": {
+              "valence": 0.4514099427598248,
+              "arousal": 0.8526613865036092,
+              "certainty": 0.45028907372631666,
+              "agency": 0.9425631945984624
+            },
+            "intensity": 0.19695874270253882
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 我感到有些困惑，可以多說一點嗎？ 但我需要更仔細地考慮。",
+              "tags": [
+                "對話",
+                "探索"
+              ]
+            },
+            "old_state": {
+              "valence": 0.38303314122050536,
+              "arousal": 0.733712357424781,
+              "certainty": 0.36528338979831815,
+              "agency": 0.7873462573618334
+            },
+            "new_state": {
+              "valence": 0.4769506266255831,
+              "arousal": 0.933712357424781,
+              "certainty": 0.36528338979831815,
+              "agency": 0.8873462573618334
+            },
+            "intensity": 0.19695874270253882
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+              "tags": [
+                "對話",
+                "探索"
+              ]
+            },
+            "old_state": {
+              "valence": 0.4769506266255831,
+              "arousal": 0.933712357424781,
+              "certainty": 0.36528338979831815,
+              "agency": 0.8873462573618334
+            },
+            "new_state": {
+              "valence": 0.5708681120306608,
+              "arousal": 1.0,
+              "certainty": 0.36528338979831815,
+              "agency": 0.9873462573618333
+            },
+            "intensity": 0.13010256399014836
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+              "tags": [
+                "對話",
+                "探索"
+              ]
+            },
+            "old_state": {
+              "valence": 0.5708681120306608,
+              "arousal": 1.0,
+              "certainty": 0.36528338979831815,
+              "agency": 0.9873462573618333
+            },
+            "new_state": {
+              "valence": 0.6647855974357385,
+              "arousal": 1.0,
+              "certainty": 0.36528338979831815,
+              "agency": 1.0
+            },
+            "intensity": 0.053285614021622185
+          },
+          {
+            "event": {
+              "type": "衝突",
+              "content": "Nova反駁: Nova: 這個問題很有趣，但我還需要更多時間理解",
+              "intensity": 0.5368810723832689,
+              "tags": [
+                "爭論",
+                "什麼是真實的？"
+              ]
+            },
+            "old_state": {
+              "valence": 0.6074602416842948,
+              "arousal": 0.9226613865036093,
+              "certainty": 0.329044124544803,
+              "agency": 0.9125631945984625
+            },
+            "new_state": {
+              "valence": 0.24639591996931415,
+              "arousal": 1.0,
+              "certainty": 0.329044124544803,
+              "agency": 0.8051869801218087
+            },
+            "intensity": 0.27288957484401255
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 我不太確定... 讓我們一起設計一個美麗的東西。Spark，你有什麼想法？讓我思考了很多 我想知道為什麼會這樣？",
+              "tags": [
+                "協作",
+                "設計一個美麗的東西"
+              ]
+            },
+            "old_state": {
+              "valence": 0.20442780847630265,
+              "arousal": 0.7904123574247811,
+              "certainty": 0.2406565565914795,
+              "agency": 0.6210275658706319
+            },
+            "new_state": {
+              "valence": 0.2983452938813804,
+              "arousal": 0.9904123574247812,
+              "certainty": 0.2406565565914795,
+              "agency": 0.7210275658706319
+            },
+            "intensity": 0.1969587427025389
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+              "tags": [
+                "協作",
+                "設計一個美麗的東西"
+              ]
+            },
+            "old_state": {
+              "valence": 0.2983452938813804,
+              "arousal": 0.9904123574247812,
+              "certainty": 0.2406565565914795,
+              "agency": 0.7210275658706319
+            },
+            "new_state": {
+              "valence": 0.39226277928645814,
+              "arousal": 1.0,
+              "certainty": 0.2406565565914795,
+              "agency": 0.8210275658706319
+            },
+            "intensity": 0.10175256399014826
+          },
+          {
+            "event": {
+              "type": "衝突",
+              "content": "Spark反駁: Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+              "intensity": 0.6753005739456076,
+              "tags": [
+                "爭論",
+                "確定性是必要的嗎？"
+              ]
+            },
+            "old_state": {
+              "valence": 0.36218970534994244,
+              "arousal": 0.9226613865036093,
+              "certainty": 0.2168799746586482,
+              "agency": 0.7514880038820312
+            },
+            "new_state": {
+              "valence": -0.04040046683373985,
+              "arousal": 1.0,
+              "certainty": 0.2168799746586482,
+              "agency": 0.6164278890929097
+            },
+            "intensity": 0.30749445023459726
+          },
+          {
+            "event": {
+              "type": "衝突",
+              "content": "Spark反駁: Spark: 我不太確定... Spark認為：Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n請表達你的不同觀點。讓我思考了很多 但我需要更仔細地考慮。",
+              "intensity": 0.580912591952196,
+              "tags": [
+                "爭論",
+                "確定性是必要的嗎？"
+              ]
+            },
+            "old_state": {
+              "valence": -0.04040046683373985,
+              "arousal": 1.0,
+              "certainty": 0.2168799746586482,
+              "agency": 0.6164278890929097
+            },
+            "new_state": {
+              "valence": -0.41467424441939865,
+              "arousal": 1.0,
+              "certainty": 0.2168799746586482,
+              "agency": 0.5002453707024704
+            },
+            "intensity": 0.24522814798804904
+          },
+          {
+            "event": {
+              "type": "發現新事物",
+              "content": "觀察到['Spark', 'Nova']的collaboration",
+              "tags": [
+                "觀察",
+                "學習"
+              ]
+            },
+            "old_state": {
+              "valence": -0.36405361598532865,
+              "arousal": 0.9226613865036093,
+              "certainty": 0.1954810509191,
+              "agency": 0.46278402823068593
+            },
+            "new_state": {
+              "valence": -0.11409043529787946,
+              "arousal": 1.0,
+              "certainty": 0.0,
+              "agency": 0.46278402823068593
+            },
+            "intensity": 0.26139142255146997
+          }
+        ]
+      },
+      "stage": {
+        "current_stage": 0,
+        "interaction_count": 18
+      },
+      "born_time": 1770257208.232973,
+      "total_interactions": 18,
+      "relationships": {
+        "Nova": {
+          "intimacy": 0.14,
+          "trust": 0.55,
+          "interaction_count": 2
+        },
+        "Spark": {
+          "intimacy": 0.3600000000000001,
+          "trust": 0.6500000000000001,
+          "interaction_count": 4
+        }
+      }
+    },
+    {
+      "name": "Spark",
+      "personality": {
+        "identity": {
+          "name": "Spark",
+          "core_question": "我如何知道我是對的？"
+        },
+        "values": {
+          "curiosity": 0.7350840772621475,
+          "caution": 0.32153404367069116,
+          "sociability": 0.8791603318786259,
+          "creativity": 0.4869217476391007,
+          "consistency": 0.47551680623597675,
+          "empathy": 0.8780822145602702,
+          "assertiveness": 0.635959264917973
+        },
+        "fears": [
+          "無意義",
+          "衝突",
+          "被誤解",
+          "孤獨"
+        ],
+        "desires": [
+          "成長",
+          "探索",
+          "理解"
+        ],
+        "beliefs": {
+          "about_self": "我正在學習存在",
+          "about_others": "他者是理解的鏡子",
+          "about_truth": "真理在對話中湧現",
+          "about_growth": "錯誤是必要的"
+        },
+        "evolution_history": []
+      },
+      "memory": {
+        "working_memory": [
+          "neutral: Nova說: Nova: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "neutral: Nova說: Nova: 我不太確定... Spark: 我感到有些困惑，可以多說一點嗎？讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "成功連結: Nova說: Nova: 我不太確定... Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。讓我思考了很多 我想知道為什麼會這樣？",
+          "成功連結: Spark貢獻: Spark: 我不太確定... 基於Spark的想法: Spark: 我不太確定... 讓我們一起設計一個美麗的東西。Spark，你有什麼想法？讓我思考了很多 我想知道為什麼會這樣？\n繼續發展這個想法。讓我思考了很多",
+          "成功連結: Spark貢獻: Spark: 我不太確定... 基於Spark的想法: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？",
+          "衝突: Spark反駁: Spark: 我不太確定... 爭論主題：確定性是必要的嗎？\nSpark，請表達你的觀點。讓我思考了很多",
+          "衝突: Spark反駁: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "neutral: Spark反駁: Spark: 這個問題很有趣，但我還需要更多時間理解",
+          "成功連結: Nova貢獻: Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "成功連結: Nova貢獻: Nova: 我不太確定... 基於Spark的想法: Spark: 我不太確定... 基於Nova的想法: Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。"
+        ],
+        "episodic_memory": [
+          {
+            "content": "觀察到['Nova', 'Spark']的collaboration",
+            "timestamp": 1770257214.5107875,
+            "emotion_intensity": 0.3205252231786443,
+            "self_relevance": 0.5,
+            "memory_type": "episodic",
+            "access_count": 24,
+            "last_accessed": 1770257214.5139213,
+            "tags": [
+              "觀察",
+              "學習"
+            ]
+          },
+          {
+            "content": "我進入了新的發展階段：具體階段",
+            "timestamp": 1770257214.5130694,
+            "emotion_intensity": 0.8,
+            "self_relevance": 1.0,
+            "memory_type": "episodic",
+            "access_count": 0,
+            "last_accessed": 1770257214.5130703,
+            "tags": [
+              "成長",
+              "里程碑"
+            ]
+          },
+          {
+            "content": "Spark反駁: Spark: 我不太確定... 爭論主題：確定性是必要的嗎？\nSpark，請表達你的觀點。讓我思考了很多",
+            "timestamp": 1770257214.5132184,
+            "emotion_intensity": 0.3067046082268956,
+            "self_relevance": 0.5,
+            "memory_type": "episodic",
+            "access_count": 3,
+            "last_accessed": 1770257214.513421,
+            "tags": [
+              "爭論",
+              "確定性是必要的嗎？"
+            ]
+          },
+          {
+            "content": "Spark反駁: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+            "timestamp": 1770257214.5133142,
+            "emotion_intensity": 0.245228147988049,
+            "self_relevance": 0.7,
+            "memory_type": "episodic",
+            "access_count": 2,
+            "last_accessed": 1770257214.513421,
+            "tags": [
+              "爭論",
+              "確定性是必要的嗎？"
+            ]
+          }
+        ],
+        "semantic_memory": {
+          "設計一個美麗的東西": {
+            "knowledge": "與['Spark']共同理解的概念",
+            "learned_at": 1770257214.5110526,
+            "reinforced": 2
+          },
+          "理解湧現是什麼": {
+            "knowledge": "與['Nova']共同理解的概念",
+            "learned_at": 1770257214.5112677,
+            "reinforced": 1
+          },
+          "解決一個困惑的問題": {
+            "knowledge": "與['Nova']共同理解的概念",
+            "learned_at": 1770257214.5140038,
+            "reinforced": 1
+          }
+        },
+        "personality_consistency": 0.47551680623597675
+      },
+      "emotion": {
+        "current_state": {
+          "valence": 0.460814580723287,
+          "arousal": 0.9242410705190125,
+          "certainty": 0.3144035853176842,
+          "agency": 0.7623200642536146
+        },
+        "baseline": {
+          "valence": 0.1644895223621694,
+          "arousal": 0.24241070519012548,
+          "certainty": 0.09826183751311776,
+          "agency": 0.20969224032863076
+        },
+        "emotion_history": [
+          {
+            "event": {
+              "type": "發現新事物",
+              "content": "觀察到['Nova', 'Spark']的collaboration",
+              "tags": [
+                "觀察",
+                "學習"
+              ]
+            },
+            "old_state": {
+              "valence": 0.0,
+              "arousal": 0.3,
+              "certainty": 0.5,
+              "agency": 0.5
+            },
+            "new_state": {
+              "valence": 0.22052522317864426,
+              "arousal": 0.5205252231786442,
+              "certainty": 0.3,
+              "agency": 0.5
+            },
+            "intensity": 0.3205252231786443
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 讓我分享一下我的想法 我想知道為什麼會這樣？",
+              "tags": [
+                "協作",
+                "設計一個美麗的東西"
+              ]
+            },
+            "old_state": {
+              "valence": 0.21492165309699676,
+              "arousal": 0.4927137713797924,
+              "certainty": 0.27982618375131174,
+              "agency": 0.47096922403286307
+            },
+            "new_state": {
+              "valence": 0.39075371947272197,
+              "arousal": 0.6927137713797924,
+              "certainty": 0.27982618375131174,
+              "agency": 0.5709692240328631
+            },
+            "intensity": 0.2379160331878626
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 這讓我想到了很多可能性",
+              "tags": [
+                "協作",
+                "設計一個美麗的東西"
+              ]
+            },
+            "old_state": {
+              "valence": 0.39075371947272197,
+              "arousal": 0.6927137713797924,
+              "certainty": 0.27982618375131174,
+              "agency": 0.5709692240328631
+            },
+            "new_state": {
+              "valence": 0.5665857858484471,
+              "arousal": 0.8927137713797924,
+              "certainty": 0.27982618375131174,
+              "agency": 0.6709692240328631
+            },
+            "intensity": 0.23791603318786253
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova貢獻: Nova: 這讓我想到了很多可能性 但我需要更仔細地考慮。",
+              "tags": [
+                "協作",
+                "理解湧現是什麼"
+              ]
+            },
+            "old_state": {
+              "valence": 0.5263761594998193,
+              "arousal": 0.8276834647608257,
+              "certainty": 0.26166974912749236,
+              "agency": 0.6248415256624399
+            },
+            "new_state": {
+              "valence": 0.7022082258755444,
+              "arousal": 1.0,
+              "certainty": 0.26166974912749236,
+              "agency": 0.7248415256624399
+            },
+            "intensity": 0.22407430080744972
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova貢獻: Nova: 這讓我想到了很多可能性",
+              "tags": [
+                "協作",
+                "理解湧現是什麼"
+              ]
+            },
+            "old_state": {
+              "valence": 0.7022082258755444,
+              "arousal": 1.0,
+              "certainty": 0.26166974912749236,
+              "agency": 0.7248415256624399
+            },
+            "new_state": {
+              "valence": 0.8780402922512696,
+              "arousal": 1.0,
+              "certainty": 0.26166974912749236,
+              "agency": 0.8248415256624398
+            },
+            "intensity": 0.13791603318786255
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 我感到有些困惑，可以多說一點嗎？",
+              "tags": [
+                "對話",
+                "探索"
+              ]
+            },
+            "old_state": {
+              "valence": 0.8066852152623596,
+              "arousal": 0.9242410705190125,
+              "certainty": 0.2453289579660549,
+              "agency": 0.7633265971290589
+            },
+            "new_state": {
+              "valence": 0.9825172816380847,
+              "arousal": 1.0,
+              "certainty": 0.2453289579660549,
+              "agency": 0.8633265971290589
+            },
+            "intensity": 0.1757954979283563
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+              "tags": [
+                "對話",
+                "探索"
+              ]
+            },
+            "old_state": {
+              "valence": 0.9825172816380847,
+              "arousal": 1.0,
+              "certainty": 0.2453289579660549,
+              "agency": 0.8633265971290589
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.2453289579660549,
+              "agency": 0.9633265971290589
+            },
+            "intensity": 0.05874135918095763
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark說: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+              "tags": [
+                "對話",
+                "探索"
+              ]
+            },
+            "old_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.2453289579660549,
+              "agency": 0.9633265971290589
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.2453289579660549,
+              "agency": 1.0
+            },
+            "intensity": 0.01833670143547056
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova說: Nova: 我感到有些困惑，可以多說一點嗎？ 但我需要更仔細地考慮。",
+              "tags": [
+                "對話",
+                "連結"
+              ]
+            },
+            "old_state": {
+              "valence": 0.8412530092488122,
+              "arousal": 0.8560580339861238,
+              "certainty": 0.2173862050799968,
+              "agency": 0.8498415256624399
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.2173862050799968,
+              "agency": 0.9498415256624398
+            },
+            "intensity": 0.201344478382532
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova說: Nova: 我感到有些困惑，可以多說一點嗎？",
+              "tags": [
+                "對話",
+                "連結"
+              ]
+            },
+            "old_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.2173862050799968,
+              "agency": 0.9498415256624398
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.2173862050799968,
+              "agency": 1.0
+            },
+            "intensity": 0.025079237168780077
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova說: Nova: 我不太確定... Spark: 我不太確定... 主題：創造讓我思考了很多 我想知道為什麼會這樣？讓我思考了很多",
+              "tags": [
+                "對話",
+                "創造"
+              ]
+            },
+            "old_state": {
+              "valence": 0.9164489522362169,
+              "arousal": 0.9242410705190125,
+              "certainty": 0.2054737683233089,
+              "agency": 0.9209692240328631
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.2054737683233089,
+              "agency": 1.0
+            },
+            "intensity": 0.11917037660595375
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova說: Nova: 我不太確定... Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。讓我思考了很多 我想知道為什麼會這樣？",
+              "tags": [
+                "對話",
+                "創造"
+              ]
+            },
+            "old_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.2054737683233089,
+              "agency": 1.0
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.2054737683233089,
+              "agency": 1.0
+            },
+            "intensity": 0.0
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 我不太確定... 基於Spark的想法: Spark: 我不太確定... 讓我們一起設計一個美麗的東西。Spark，你有什麼想法？讓我思考了很多 我想知道為什麼會這樣？\n繼續發展這個想法。讓我思考了很多",
+              "tags": [
+                "協作",
+                "設計一個美麗的東西"
+              ]
+            },
+            "old_state": {
+              "valence": 0.9164489522362169,
+              "arousal": 0.9242410705190125,
+              "certainty": 0.19475257524228978,
+              "agency": 0.9209692240328631
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.19475257524228978,
+              "agency": 1.0
+            },
+            "intensity": 0.11917037660595375
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Spark貢獻: Spark: 我不太確定... 基於Spark的想法: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？",
+              "tags": [
+                "協作",
+                "設計一個美麗的東西"
+              ]
+            },
+            "old_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.19475257524228978,
+              "agency": 1.0
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.19475257524228978,
+              "agency": 1.0
+            },
+            "intensity": 0.0
+          },
+          {
+            "event": {
+              "type": "理解突破",
+              "description": "進化到具體階段"
+            },
+            "old_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.19475257524228978,
+              "agency": 1.0
+            },
+            "new_state": {
+              "valence": 1.0,
+              "arousal": 1.0,
+              "certainty": 0.3947525752422898,
+              "agency": 1.0
+            },
+            "intensity": 0.1
+          },
+          {
+            "event": {
+              "type": "衝突",
+              "content": "Spark反駁: Spark: 我不太確定... 爭論主題：確定性是必要的嗎？\nSpark，請表達你的觀點。讓我思考了很多",
+              "intensity": 0.6753005739456076,
+              "tags": [
+                "爭論",
+                "確定性是必要的嗎？"
+              ]
+            },
+            "old_state": {
+              "valence": 0.9164489522362169,
+              "arousal": 0.9242410705190125,
+              "certainty": 0.3651035014693726,
+              "agency": 0.9209692240328631
+            },
+            "new_state": {
+              "valence": 0.5138587800525347,
+              "arousal": 1.0,
+              "certainty": 0.3651035014693726,
+              "agency": 0.7859091092437416
+            },
+            "intensity": 0.3067046082268956
+          },
+          {
+            "event": {
+              "type": "衝突",
+              "content": "Spark反駁: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+              "intensity": 0.580912591952196,
+              "tags": [
+                "爭論",
+                "確定性是必要的嗎？"
+              ]
+            },
+            "old_state": {
+              "valence": 0.5138587800525347,
+              "arousal": 1.0,
+              "certainty": 0.3651035014693726,
+              "agency": 0.7859091092437416
+            },
+            "new_state": {
+              "valence": 0.13958500246687594,
+              "arousal": 1.0,
+              "certainty": 0.3651035014693726,
+              "agency": 0.6697265908533023
+            },
+            "intensity": 0.245228147988049
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova貢獻: Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+              "tags": [
+                "協作",
+                "解決一個困惑的問題"
+              ]
+            },
+            "old_state": {
+              "valence": 0.1420754544564053,
+              "arousal": 0.9242410705190125,
+              "certainty": 0.3384193350737471,
+              "agency": 0.6237231558008351
+            },
+            "new_state": {
+              "valence": 0.3179075208321305,
+              "arousal": 1.0,
+              "certainty": 0.3384193350737471,
+              "agency": 0.7237231558008351
+            },
+            "intensity": 0.17579549792835633
+          },
+          {
+            "event": {
+              "type": "成功連結",
+              "content": "Nova貢獻: Nova: 我不太確定... 基於Spark的想法: Spark: 我不太確定... 基於Nova的想法: Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+              "tags": [
+                "協作",
+                "解決一個困惑的問題"
+              ]
+            },
+            "old_state": {
+              "valence": 0.3179075208321305,
+              "arousal": 1.0,
+              "certainty": 0.3384193350737471,
+              "agency": 0.7237231558008351
+            },
+            "new_state": {
+              "valence": 0.49373958720785566,
+              "arousal": 1.0,
+              "certainty": 0.3384193350737471,
+              "agency": 0.8237231558008351
+            },
+            "intensity": 0.13791603318786258
+          }
+        ]
+      },
+      "stage": {
+        "current_stage": 1,
+        "interaction_count": 25
+      },
+      "born_time": 1770257208.23299,
+      "total_interactions": 25,
+      "relationships": {
+        "Spark": {
+          "intimacy": 0.3600000000000001,
+          "trust": 0.6500000000000001,
+          "interaction_count": 4
+        },
+        "Nova": {
+          "intimacy": 0.44000000000000006,
+          "trust": 0.7000000000000002,
+          "interaction_count": 4
+        }
+      }
+    }
+  ],
+  "shared_history": [
+    {
+      "participants": [
+        "Nova",
+        "Spark"
+      ],
+      "task": "理解湧現是什麼",
+      "exchanges": [
+        {
+          "speaker": "Nova",
+          "content": "Nova: 這是一個值得討論的話題 我想知道為什麼會這樣？",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 讓我分享一下我的想法 我想知道為什麼會這樣？",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 讓我分享一下我的想法",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 讓我分享一下我的想法",
+          "type": "contribution"
+        }
+      ],
+      "outcome": "success",
+      "round": 1,
+      "type": "collaboration"
+    },
+    {
+      "participants": [
+        "Spark",
+        "Spark"
+      ],
+      "task": "設計一個美麗的東西",
+      "exchanges": [
+        {
+          "speaker": "Spark",
+          "content": "Spark: 讓我分享一下我的想法 我想知道為什麼會這樣？",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這讓我想到了很多可能性",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？",
+          "type": "contribution"
+        }
+      ],
+      "outcome": "success",
+      "round": 2,
+      "type": "collaboration"
+    },
+    {
+      "participants": [
+        "Spark",
+        "Nova"
+      ],
+      "task": "理解湧現是什麼",
+      "exchanges": [
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 這讓我想到了很多可能性 但我需要更仔細地考慮。",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... 基於Nova的想法: Nova: 這讓我想到了很多可能性 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 這讓我想到了很多可能性",
+          "type": "contribution"
+        }
+      ],
+      "outcome": "success",
+      "round": 3,
+      "type": "collaboration"
+    },
+    {
+      "participants": [
+        "Spark",
+        "Spark"
+      ],
+      "topic": "探索",
+      "exchanges": [
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？ 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... Spark: 我感到有些困惑，可以多說一點嗎？ 但我需要更仔細地考慮。讓我思考了很多 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。"
+        }
+      ],
+      "round": 4,
+      "type": "dialogue"
+    },
+    {
+      "participants": [
+        "Spark",
+        "Nova"
+      ],
+      "topic": "什麼是真實的？",
+      "exchanges": [
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+          "stance": "position"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+          "stance": "counterargument"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... Nova: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。讓我思考了很多 但我需要更仔細地考慮。",
+          "stance": "argument"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 這個問題很有趣，但我還需要更多時間理解",
+          "stance": "counterargument"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？",
+          "stance": "argument"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "stance": "counterargument"
+        }
+      ],
+      "resolution": "agree_to_disagree",
+      "round": 5,
+      "type": "debate"
+    },
+    {
+      "participants": [
+        "Spark",
+        "Nova"
+      ],
+      "topic": "連結",
+      "exchanges": [
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 我感到有些困惑，可以多說一點嗎？"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？ 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 我感到有些困惑，可以多說一點嗎？ 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 我感到有些困惑，可以多說一點嗎？"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？"
+        }
+      ],
+      "round": 6,
+      "type": "dialogue"
+    },
+    {
+      "participants": [
+        "Spark",
+        "Nova"
+      ],
+      "topic": "創造",
+      "exchanges": [
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... 主題：創造讓我思考了很多 我想知道為什麼會這樣？"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 我不太確定... Spark: 我不太確定... 主題：創造讓我思考了很多 我想知道為什麼會這樣？讓我思考了很多"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 我不太確定... Spark: 我感到有些困惑，可以多說一點嗎？讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 我不太確定... Spark: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。讓我思考了很多 我想知道為什麼會這樣？"
+        }
+      ],
+      "round": 7,
+      "type": "dialogue"
+    },
+    {
+      "participants": [
+        "Spark",
+        "Spark"
+      ],
+      "task": "設計一個美麗的東西",
+      "exchanges": [
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... 讓我們一起設計一個美麗的東西。Spark，你有什麼想法？讓我思考了很多 我想知道為什麼會這樣？",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... 基於Spark的想法: Spark: 我不太確定... 讓我們一起設計一個美麗的東西。Spark，你有什麼想法？讓我思考了很多 我想知道為什麼會這樣？\n繼續發展這個想法。讓我思考了很多",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... 基於Spark的想法: Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？",
+          "type": "contribution"
+        }
+      ],
+      "outcome": "success",
+      "round": 8,
+      "type": "collaboration"
+    },
+    {
+      "participants": [
+        "Spark",
+        "Spark"
+      ],
+      "topic": "確定性是必要的嗎？",
+      "exchanges": [
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... 爭論主題：確定性是必要的嗎？\nSpark，請表達你的觀點。讓我思考了很多",
+          "stance": "position"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 但我需要更仔細地考慮。",
+          "stance": "counterargument"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "stance": "argument"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... Spark認為：Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n請表達你的不同觀點。讓我思考了很多 但我需要更仔細地考慮。",
+          "stance": "counterargument"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解",
+          "stance": "argument"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解",
+          "stance": "counterargument"
+        }
+      ],
+      "resolution": "agree_to_disagree",
+      "round": 9,
+      "type": "debate"
+    },
+    {
+      "participants": [
+        "Spark",
+        "Nova"
+      ],
+      "task": "解決一個困惑的問題",
+      "exchanges": [
+        {
+          "speaker": "Spark",
+          "content": "Spark: 這個問題很有趣，但我還需要更多時間理解 我想知道為什麼會這樣？",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Spark",
+          "content": "Spark: 我不太確定... 基於Nova的想法: Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "type": "contribution"
+        },
+        {
+          "speaker": "Nova",
+          "content": "Nova: 我不太確定... 基於Spark的想法: Spark: 我不太確定... 基於Nova的想法: Nova: 我感到有些困惑，可以多說一點嗎？ 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。\n繼續發展這個想法。讓我思考了很多 我想知道為什麼會這樣？ 但我需要更仔細地考慮。",
+          "type": "contribution"
+        }
+      ],
+      "outcome": "success",
+      "round": 10,
+      "type": "collaboration"
+    }
+  ],
+  "culture": {
+    "shared_concepts": {
+      "理解湧現是什麼": {
+        "emerged_at": 1,
+        "contributors": [
+          "Nova",
+          "Spark"
+        ],
+        "understanding_count": 3
+      },
+      "設計一個美麗的東西": {
+        "emerged_at": 2,
+        "contributors": [
+          "Spark",
+          "Spark"
+        ],
+        "understanding_count": 3
+      },
+      "解決一個困惑的問題": {
+        "emerged_at": 10,
+        "contributors": [
+          "Spark",
+          "Nova"
+        ],
+        "understanding_count": 2
+      }
+    },
+    "norms": [],
+    "stories": []
+  },
+  "round_count": 10
+}

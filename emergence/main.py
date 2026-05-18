@@ -6,9 +6,9 @@ Emergence System - Main Entry Point
 
 import argparse
 import os
-from llm_interface import create_llm_interface
-from community import Community
-from agent import Agent
+from .llm_interface import create_llm_interface
+from .community import Community
+from .agent import Agent
 
 
 def run_quick_demo():
@@ -153,9 +153,10 @@ def continue_from_save(filepath: str):
     print("1. Mock (測試)")
     print("2. OpenAI")
     print("3. Anthropic")
-    print("4. Local (Ollama)")
+    print("4. Gemini")
+    print("5. Local (Ollama)")
 
-    choice = input("選擇 (1-4): ").strip()
+    choice = input("選擇 (1-5): ").strip()
 
     if choice == "1":
         llm = create_llm_interface("mock")
@@ -168,6 +169,10 @@ def continue_from_save(filepath: str):
         model = input("模型 (默認claude-3-sonnet): ").strip() or "claude-3-sonnet-20240229"
         llm = create_llm_interface("anthropic", api_key=api_key, model=model)
     elif choice == "4":
+        api_key = input("Gemini API Key: ").strip()
+        model = input("模型 (默認gemini-2.5-pro): ").strip() or "gemini-2.5-pro"
+        llm = create_llm_interface("gemini", api_key=api_key, model=model)
+    elif choice == "5":
         model = input("模型 (默認llama2): ").strip() or "llama2"
         llm = create_llm_interface("local", model=model)
     else:
@@ -198,14 +203,14 @@ def main():
 
     parser.add_argument(
         "--llm",
-        choices=["mock", "openai", "anthropic", "local"],
+        choices=["mock", "openai", "anthropic", "gemini", "local"],
         default="mock",
         help="LLM類型"
     )
 
     parser.add_argument(
         "--api-key",
-        help="API密鑰（OpenAI或Anthropic）"
+        help="API密鑰（OpenAI、Anthropic或Gemini）"
     )
 
     parser.add_argument(
@@ -238,8 +243,8 @@ def main():
         run_quick_demo()
 
     elif args.mode == "run":
-        if args.llm in ["openai", "anthropic"] and not args.api_key:
-            print("錯誤：使用OpenAI或Anthropic需要提供--api-key")
+        if args.llm in ["openai", "anthropic", "gemini"] and not args.api_key:
+            print("錯誤：使用OpenAI、Anthropic或Gemini需要提供--api-key")
             return
 
         run_with_real_llm(
@@ -263,6 +268,11 @@ def main():
                 print("錯誤：需要--api-key")
                 return
             llm = create_llm_interface("anthropic", api_key=args.api_key, model=args.model or "claude-3-sonnet-20240229")
+        elif args.llm == "gemini":
+            if not args.api_key:
+                print("錯誤：需要--api-key")
+                return
+            llm = create_llm_interface("gemini", api_key=args.api_key, model=args.model or "gemini-2.5-pro")
         elif args.llm == "local":
             llm = create_llm_interface("local", model=args.model or "llama2")
 
@@ -281,28 +291,16 @@ def main():
 
 
 if __name__ == "__main__":
-    # 如果沒有命令行參數，顯示幫助菜單
-    import sys
-    if len(sys.argv) == 1:
-        print("\n" + "="*60)
-        print("Emergence System")
-        print("具有人格與成長能力的AI系統")
-        print("="*60 + "\n")
-
-        print("快速開始：")
-        print("  python main.py demo                    # 快速演示（Mock LLM）")
-        print("  python main.py interactive              # 與單個Agent對話（Mock）")
-        print("\n使用真實LLM：")
-        print("  python main.py run --llm openai --api-key YOUR_KEY")
-        print("  python main.py run --llm anthropic --api-key YOUR_KEY")
-        print("  python main.py run --llm local --model llama2")
-        print("\n更多選項：")
-        print("  python main.py run --help")
-        print()
-
-        # 直接運行demo
-        response = input("按Enter運行演示，或輸入'q'退出: ")
-        if response.lower() != 'q':
-            run_quick_demo()
-    else:
-        main()
+    print("\n錯誤：請使用 'python -m emergence' 來執行此程式")
+    print("\n快速開始：")
+    print("  cd /home/ubuntu/Projects/Garys_side_project/CLM/CLM")
+    print("  python -m emergence demo                    # 快速演示（Mock LLM）")
+    print("  python -m emergence interactive              # 與單個Agent對話（Mock）")
+    print("\n使用真實LLM：")
+    print("  python -m emergence run --llm openai --api-key YOUR_KEY")
+    print("  python -m emergence run --llm anthropic --api-key YOUR_KEY")
+    print("  python -m emergence run --llm gemini --api-key YOUR_KEY")
+    print("  python -m emergence run --llm local --model llama2")
+    print("\n更多選項：")
+    print("  python -m emergence run --help")
+    print()

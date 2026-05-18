@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML model weights / checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.pkl
+*.pickle
+checkpoints/
+checkpoints_*/
+ckpts/
+saved_models/
+
+# Experiment tracking
+wandb/
+mlruns/
+lightning_logs/
+tb_logs/
+
+# Logs
+*.log
+nohup.out
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+.claude/
+
+# Secrets
+.env
+.env.local
+*.secret

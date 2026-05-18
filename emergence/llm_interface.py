@@ -182,13 +182,13 @@ class LocalLLMInterface(BaseLLMInterface):
 class GeminiInterface(BaseLLMInterface):
     """Google Gemini API 接口"""
 
-    def __init__(self, api_key: str, model: str = "gemini-pro"):
+    def __init__(self, api_key: str, model: str = "gemini-2.5-pro"):
         """
         初始化Gemini接口
 
         Args:
             api_key: Google API密鑰
-            model: 模型名稱 (gemini-pro, gemini-pro-vision等)
+            model: 模型名稱 (gemini-2.5-pro, gemini-2.0-flash等)
         """
         self.api_key = api_key
         self.model = model
@@ -219,7 +219,20 @@ class GeminiInterface(BaseLLMInterface):
                     "max_output_tokens": max_tokens,
                 }
             )
-            return response.text
+            
+            # 安全地提取回應文字
+            if response.candidates:
+                candidate = response.candidates[0]
+                if candidate.content and candidate.content.parts:
+                    return candidate.content.parts[0].text
+                elif hasattr(candidate, 'finish_reason'):
+                    return f"[回應被過濾: {candidate.finish_reason}]"
+            
+            # 嘗試直接獲取 text
+            if hasattr(response, 'text') and response.text:
+                return response.text
+                
+            return "[無法獲取回應]"
         except Exception as e:
             return f"[LLM錯誤: {str(e)}]"
 
@@ -320,7 +333,7 @@ def create_llm_interface(
         llm = create_llm_interface("anthropic", api_key="sk-ant-...", model="claude-3-sonnet-20240229")
 
         # Google Gemini
-        llm = create_llm_interface("gemini", api_key="YOUR_GEMINI_KEY", model="gemini-pro")
+        llm = create_llm_interface("gemini", api_key="YOUR_GEMINI_KEY", model="gemini-2.5-pro")
 
         # 本地Ollama
         llm = create_llm_interface("local", model="llama2")
